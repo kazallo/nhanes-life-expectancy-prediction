@@ -24,7 +24,14 @@ Working with lightly preprocessed NHANES data (`46,281` training samples, `93` f
 
 ## Files
 
-- `ai_smart_health_portfolio_01_life_expectancy_template.ipynb` — Complete analysis, training pipeline, SHAP visualizations, and holdout prediction script.
+- `life_expectancy_prediction.py` — Standalone Python script containing the full cleaning, feature selection, training, evaluation, SHAP explainability, and holdout prediction pipeline.
+- `ai_smart_health_portfolio_01_life_expectancy_template.ipynb` — Original Jupyter notebook with outputs, plots, and written analysis.
+
+## Usage
+
+```bash
+python life_expectancy_prediction.py
+```
 
 ## Requirements
 
