@@ -4,7 +4,7 @@ Machine learning portfolio project (*Intelligent Systems for Smart Health, 2026*
 
 ## Overview
 
-Working with lightly preprocessed NHANES data (`46,281` training samples, `93` features, plus a `1,000`-sample blinded holdout set), this notebook covers the full tabular ML workflow:
+Working with lightly preprocessed NHANES data (`46,281` training samples, `93` features, plus a `1,000`-sample blinded holdout set), this project covers the full tabular ML workflow:
 
 1. **Data Exploration & Quality Inspection** — Identifying missing values, corrupted near-zero measurements, NHANES special missing-value codes, and severe class imbalance across horizons (`1.1%` positive rate for 1-year mortality up to `13.3%` for 10-year mortality).
 2. **Data Cleaning & Feature Selection** — Converting survey error codes to `NaN`, handling invalid values, median imputation, and selecting the top 30 predictive features using `SelectKBest(f_classif)` (e.g., `age`, `education`, blood markers such as `LBXGH`, `LBXRDW`, `LBXHGB`, medical history `MCQ*`, and blood pressure features).
@@ -25,7 +25,6 @@ Working with lightly preprocessed NHANES data (`46,281` training samples, `93` f
 ## Files
 
 - `life_expectancy_prediction.py` — Standalone Python script containing the full cleaning, feature selection, training, evaluation, SHAP explainability, and holdout prediction pipeline.
-- `ai_smart_health_portfolio_01_life_expectancy_template.ipynb` — Original Jupyter notebook with outputs, plots, and written analysis.
 
 ## Usage
 
@@ -36,6 +35,6 @@ python life_expectancy_prediction.py
 ## Requirements
 
 - Python 3.10+
-- `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`, `shap`, `tqdm`
+- `numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`, `shap`
 
-> **Note:** The NHANES CSV dataset files are not included in this repository. To re-run the notebook, place the dataset files in the expected paths configured in the data-loading cell.
+> **Note:** The NHANES CSV dataset files are not included in this repository. To run the script, place the dataset files in the expected `DATA_DIR` path configured at the top of `life_expectancy_prediction.py`.
